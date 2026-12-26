@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="t">
+  <title id="t">Excel techniques used in the social media campaign workbooks: Power Query, PivotTables, slicers, RANK.EQ, CORREL, moving averages</title>
+  <style>.a { font: 700 26px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; fill: #5EEAD4; } .h { font: 700 30px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; fill: #F1F6FF; }
+    .chipbox { animation: glow 5.4s ease-in-out infinite; }
+    @keyframes glow { 0%, 22%, 100% { fill: #0F2038; stroke: #1F7A55; } 8% { fill: #12324A; stroke: #34D399; } }
+    @media (prefers-reduced-motion: reduce) { .chipbox { animation: none; } }</style>
+  <rect width="600" height="380" rx="18" fill="#0A1628"/>
+  <rect x=".5" y=".5" width="599" height="379" rx="18" fill="none" stroke="#1F3B63"/>
+  <g transform="translate(26 26)"><g>
+  <rect x="8" y="8" width="48" height="48" rx="8" fill="#107C41"/>
+  <path d="M34 8h16a6 6 0 0 1 6 6v36a6 6 0 0 1-6 6H34z" fill="#21A366"/>
+  <path d="M36 20h14M36 30h14M36 40h14" stroke="#E8F5EC" stroke-width="2.2" stroke-linecap="round" opacity=".85"/>
+  <path d="M15 20l12 24M27 20L15 44" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/>
+</g></g>
+  <text x="104" y="72" class="h">Excel analytics</text>
+  <rect class="chipbox" style="animation-delay:0.0s" x="30" y="120" width="260" height="64" rx="14" fill="#0F2038" stroke="#1F7A55" stroke-opacity=".7"/><text x="160" y="161" text-anchor="middle" class="a">Power Query</text><rect class="chipbox" style="animation-delay:0.9s" x="310" y="120" width="260" height="64" rx="14" fill="#0F2038" stroke="#1F7A55" stroke-opacity=".7"/><text x="440" y="161" text-anchor="middle" class="a">PivotTables</text><rect class="chipbox" style="animation-delay:1.8s" x="30" y="202" width="260" height="64" rx="14" fill="#0F2038" stroke="#1F7A55" stroke-opacity=".7"/><text x="160" y="243" text-anchor="middle" class="a">Slicers</text><rect class="chipbox" style="animation-delay:2.7s" x="310" y="202" width="260" height="64" rx="14" fill="#0F2038" stroke="#1F7A55" stroke-opacity=".7"/><text x="440" y="243" text-anchor="middle" class="a">RANK.EQ</text><rect class="chipbox" style="animation-delay:3.6s" x="30" y="284" width="260" height="64" rx="14" fill="#0F2038" stroke="#1F7A55" stroke-opacity=".7"/><text x="160" y="325" text-anchor="middle" class="a">CORREL</text><rect class="chipbox" style="animation-delay:4.5s" x="310" y="284" width="260" height="64" rx="14" fill="#0F2038" stroke="#1F7A55" stroke-opacity=".7"/><text x="440" y="325" text-anchor="middle" class="a">Moving avg</text>
+</svg>
