@@ -107,7 +107,7 @@ On the campaign side I calculated engagement per unit of budget, compared engage
 
 For my capstone I wanted to understand what separates well-rated games from the rest. There was no ready-made dataset, so I collected one with a short Python script against the RAWG API: 1,000 games with 19 attributes (genre, platform, ratings, reviews, Metacritic score, ESRB rating and so on). I cleaned it in pandas and built a four-page Power BI report with KPI cards, genre and release trends, a Top Games page, bookmarks for navigation, drill-through and row-level security roles.
 
-Critic scores lined up closely with player ratings. A simple Random Forest model also ranked Metacritic score as the strongest factor (R² 0.67 on test data). Action and adventure titles dominate the catalogue, and releases peaked in the mid-2010s.
+Critic scores lined up closely with player ratings. A Random Forest reached R² 0.672 on one saved holdout split. The notebook now includes a mean-prediction baseline comparison, but its result still needs to be run and saved. Metacritic score had the highest feature importance in this fit; that describes predictive association, not causation. Action and adventure titles dominate the catalogue, and releases peaked in the mid-2010s.
 
 <table>
   <tr>
@@ -122,11 +122,11 @@ Critic scores lined up closely with player ratings. A simple Random Forest model
 
 ### Online Shopper Behaviour · Python
 
-An 800-response shopping survey (Amazon customers). I cleaned it (157 missing values, inconsistent labels, duplicate column names) and looked at how people search, why they abandon carts and how much they trust reviews. High shipping cost was the top reason for leaving a cart (224 of 800). I then grouped customers into Frequent, Occasional and At-risk segments using purchase frequency and satisfaction, and suggested retention offers for the at-risk group and work on shipping costs to cut abandonment.
+An 800-response shopping survey (Amazon customers). I cleaned it (157 missing values, inconsistent labels, duplicate column names) and looked at how people search, why they abandon carts and how much they trust reviews. High shipping cost was the top reason for leaving a cart (224 of 800). I also created rule-based and exploratory K-means segments. These are descriptive survey findings, not validated predictions of future purchasing. The notebook is now titled Customer Behaviour & Segmentation because it does not implement market-basket association rules.
 
 <img src="./assets/projects/amazon-cart-abandonment.png" width="100%" alt="Cart abandonment reasons: high shipping costs 224, better price elsewhere 206, changed mind 194, others 176." />
 
-`Python` `pandas` `Seaborn` · [notebook](https://github.com/taha-data-analyst/DATA_SCIENCE/blob/main/PROJECTS/MACHINE%20LEARNING/Market%20Basket%20Analysis%20For%20Amazon.ipynb) · [report](https://github.com/taha-data-analyst/DATA_SCIENCE/blob/main/PROJECTS/MACHINE%20LEARNING/ML_Project_Amazon.pdf) · [video](https://www.loom.com/share/d938e761af424b5ca8c7919f56082a64)
+`Python` `pandas` `Seaborn` · [notebook](https://github.com/taha-data-analyst/DATA_SCIENCE/blob/main/PROJECTS/MACHINE%20LEARNING/Customer%20Behaviour%20and%20Segmentation.ipynb) · [report](https://github.com/taha-data-analyst/DATA_SCIENCE/blob/main/PROJECTS/MACHINE%20LEARNING/ML_Project_Amazon.pdf) · [video](https://www.loom.com/share/d938e761af424b5ca8c7919f56082a64)
 
 ---
 
