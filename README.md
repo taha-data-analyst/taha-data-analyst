@@ -15,7 +15,7 @@ Hi, I'm Taha, a data analyst who mostly works in **Excel, Power BI and SQL**.
 
 What I enjoy is the part between a vague business question and a clear answer: working out which numbers actually matter, cleaning the data until I trust it, and putting the result in a dashboard or a short summary that someone can act on. I use Python (pandas) when a dataset is too messy or too big for Excel.
 
-The projects below come from my data analytics training. They cover customer retention for a retailer, delivery delays for a logistics network, social media campaigns, banking customers and the games market. I'm looking for a **Data Analyst, Business Analyst or BI Analyst** role.
+I'm an **early-career data analyst** building project-based experience in retail, logistics, marketing, customer behaviour and gaming. I'm looking for an entry-level **Data Analyst, Business Analyst or BI Analyst** role. These are training and portfolio projects, not industry employment.
 
 <p align="center">
   <img src="./assets/numbers.svg" width="100%" alt="From my projects: 8 dashboard pages in 2 Power BI reports, about 30 DAX measures in a 5-table model, 34 SQL statements across 5 tables, 11 PivotTables across 6 Excel workbooks, 1,000 records collected from a REST API." />
@@ -41,11 +41,11 @@ The projects below come from my data analytics training. They cover customer ret
 
 <img src="./assets/projects/tesco-loyalty-promotion.jpg" width="100%" alt="Loyalty and Promotion dashboard: 51% promo transactions, spend with vs without promotion, churn by loyalty tier, points earned vs redeemed." />
 
-A retailer (Tesco dataset) wanted to know who is leaving, and whether loyalty tiers and promotions are keeping customers. I brought five tables into Power Query (customers, transactions, loyalty, stores, churn labels), cleaned them, built the relationships, and wrote around 30 DAX measures: churn rate, repeat rate, purchase tiers, promotion share, average spend with and without promotion, and a CLV measure with percentile-based segments.
+Using a Tesco-style customer-retention dataset, I modelled five tables and built around 30 DAX measures across churn, repeat purchasing, promotion activity, spend and customer value. In this 300-customer sample, 155 customers are labelled churned (**51.7%**). That is a descriptive sample rate; it does not show why customers left.
 
-The report has four main pages (Overview, Loyalty & Promotions, Stores & Regions, Customer Segments), all sharing the same slicers for region, income group, loyalty tier and store type. **84.67%** of customers came back for a repeat purchase, and **51%** of transactions used a promotion.
+The report has four main pages (Overview, Loyalty & Promotions, Stores & Regions, Customer Segments), with shared slicers for region, income group, loyalty tier and store type. **51%** of transactions used a promotion. This is a transaction share, not evidence that promotions reduced churn.
 
-My recommendations: put loyalty incentives behind the highest-value customers, run targeted promotions in the regions with the most churn, and make reward points easier to redeem. Members were earning far more points than they spent.
+My next step would be a measured retention pilot for high-value and high-churn segments, with a control group to test whether targeted incentives improve retention. The report also highlights a gap between points earned and redeemed that could merit a usability test.
 
 <table>
   <tr>
@@ -95,7 +95,7 @@ WHERE processing_time_min > global_avg;
 
 A beverage brand's social media team wanted to know which platforms, content types, hashtags and campaigns were worth the budget. I built six workbooks. Power Query loads and cleans the post, follower and campaign data, including splitting the hashtag lists into rows. Calculated columns give engagement rate and net follower growth, and PivotTables with slicers break engagement down by platform, content type and hashtag.
 
-On the campaign side I calculated engagement per unit of budget, compared engagement before vs during each campaign, and smoothed weekly follower growth with a 3-week moving average. The most useful finding was that ad spend barely moved follower growth (**r ≈ 0.09**). In my analysis, Instagram and YouTube with video, reel and carousel content gave the best engagement, so that's where I suggested shifting effort.
+On the campaign side I calculated engagement per unit of budget, compared engagement before vs during each campaign, and smoothed weekly follower growth with a 3-week moving average. The budget ratio is an efficiency measure, not financial ROI. The most useful finding was that ad spend barely moved follower growth (**r ≈ 0.09**). In my analysis, Instagram and YouTube with video, reel and carousel content gave the best engagement, so that's where I suggested shifting effort.
 
 `Excel` `Power Query` `PivotTables` `Slicers` · [workbooks](https://github.com/taha-data-analyst/DATA_SCIENCE/tree/main/PROJECTS/EXCEL)
 
@@ -105,9 +105,9 @@ On the campaign side I calculated engagement per unit of budget, compared engage
 
 <img src="./assets/projects/capstone-powerbi-dashboard.jpg" width="100%" alt="Power BI dashboard: 1,000 games, 2M reviews, average Metacritic 79.75, average rating 3.69, release trend, ESRB split, top genres, rating distribution." />
 
-For my capstone I wanted to understand what separates well-rated games from the rest. There was no ready-made dataset, so I collected one with a short Python script against the RAWG API: 1,000 games with 19 attributes (genre, platform, ratings, reviews, Metacritic score, ESRB rating and so on). I cleaned it in pandas and built a four-page Power BI report with KPI cards, genre and release trends, a Top Games page, bookmarks for navigation, drill-through and row-level security roles.
+For my capstone I explored which game attributes were associated with user ratings. I used a saved RAWG export of 1,000 games, validated and prepared the data in pandas, and built a four-page Power BI report with KPI cards, genre and release trends, a Top Games page, bookmarks, drill-through and row-level security roles.
 
-Critic scores lined up closely with player ratings. A Random Forest reached R² 0.672 on one saved holdout split. The notebook now includes a mean-prediction baseline comparison, but its result still needs to be run and saved. Metacritic score had the highest feature importance in this fit; that describes predictive association, not causation. Action and adventure titles dominate the catalogue, and releases peaked in the mid-2010s.
+On the same 80/20 holdout split (`random_state=42`), a mean-rating baseline scored MAE 0.438, RMSE 0.546 and R² −0.001; the Random Forest scored MAE 0.234, RMSE 0.313 and R² 0.672. Metacritic score had the highest feature importance in this fit. These results are preliminary: one split only, and feature importance shows association rather than causation. Action and adventure titles dominate the sample, and releases peaked in the mid-2010s.
 
 <table>
   <tr>
@@ -150,7 +150,6 @@ Transaction data for a bank's customers. I built credit, debit and net-flow colu
 | Banking Customer Behaviour & Risk | Banking | Python | [open](https://github.com/taha-data-analyst/DATA_SCIENCE/tree/main/PROJECTS/PYTHON) |
 | DATA_SCIENCE project collection | Analytics portfolio | Excel, Power BI, SQL, Python | [open](https://github.com/taha-data-analyst/DATA_SCIENCE) |
 | Analytics portfolio landing page | Portfolio | Multiple | [open](https://github.com/taha-data-analyst/data-analytics-portfolio) |
-| Existing profile README draft (repo name needs correction) | Profile | Markdown | [open](https://github.com/taha-data-analyst/-taha-data-analyst) |
 
 Files are available in these folders as notebooks, SQL scripts, reports, or zipped Excel and capstone workbooks. Videos are linked where available.
 
